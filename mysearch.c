@@ -9,8 +9,9 @@ int main(int argc, char *argv[]) {
 
     char buffer[1024];
     while (fgets(buffer, sizeof(buffer), stdin) != NULL)  {
-        char *match = strstr(buffer, argv[1]);
-        if(match != NULL) { // if we found argv[1] in this line,
+
+        char *match = strstr(buffer, argv[1]); // search for argv[1] in current line
+        if(match != NULL) { // if we found it
             printf("%s", buffer);
         }
     }
